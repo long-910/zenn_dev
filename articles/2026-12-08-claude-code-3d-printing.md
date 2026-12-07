@@ -1,5 +1,5 @@
 ---
-title: "Claude Code に 3D プリンタ用パーツを設計させる——OpenSCAD × Bambu Lab でどこまで自動化できたか"
+title: "Claude Code で 3D プリントするモノを設計する——OpenSCAD × Bambu Lab でどこまで自動化できたか"
 emoji: "🖨️"
 type: "tech"
 topics: ["claudecode", "openscad", "3dprinter", "bambulab", "githubactions"]
@@ -7,11 +7,11 @@ published: true
 published_at: "2026-12-08 09:00"
 ---
 
-![Claude Code に 3D プリンタ用パーツを設計させるシステム。会話で依頼→.scad を設計→画像で自己チェック→STL/3MF→.gcode.3mf→送信して印刷。ケース1の伸縮式 LED リングとケース2のねじ蓋ケースのレンダリング](/images/claude-3d-printing/hero.png)
+![Claude Code で 3D プリントするモノを設計するシステム。会話で依頼→.scad を設計→画像で自己チェック→STL/3MF→.gcode.3mf→送信して印刷。ケース1の伸縮式 LED リングとケース2のねじ蓋ケースのレンダリング](/images/claude-3d-printing/hero.png)
 
 ## はじめに
 
-3D プリンタ（Bambu Lab P1S）で使う小物を、**Claude Code に設計させる仕組み**を作りました。
+3D プリンタ（Bambu Lab P1S）で印刷する小物（ダーツボード用の LED リングや、ねじ蓋ケースなど）を、**Claude Code に設計させる仕組み**を作りました。
 
 ポイントは「AI に CAD ソフトを操作させる」のではなく、**形をコードで書く CAD（OpenSCAD）を使い、設計からスライスまでをコマンドとリポジトリのルールで固めた**ことです。こうすると Claude は普段のプログラミングと同じように「コードを書く → ビルドする → 結果を見る → 直す」を回せます。
 
