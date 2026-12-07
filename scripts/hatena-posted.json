@@ -180,5 +180,12 @@
     "title": "LM Studio の使い方を図で整理した——モデル選びから API サーバー・CLI まで",
     "posted_at": "2026-10-29T15:07:07Z",
     "updated_at": "2026-10-29T15:07:07Z"
+  },
+  "2026-12-08-claude-code-3d-printing.md": {
+    "url": "https://long910.hatenablog.com/entry/2026/12/08/015148",
+    "entry_url": "https://blog.hatena.ne.jp/long910/long910.hatenablog.com/atom/entry/14729835035351631888",
+    "title": "Claude Code で 3D プリントするモノを設計する——OpenSCAD × Bambu Lab でどこまで自動化できたか",
+    "posted_at": "2026-12-07T16:51:49Z",
+    "updated_at": "2026-12-07T16:51:49Z"
   }
 }
