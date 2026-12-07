@@ -7,7 +7,7 @@ published: true
 published_at: "2026-12-08 09:00"
 ---
 
-![Claude Code で 3D プリントするモノを設計するシステム。会話で依頼→.scad を設計→画像で自己チェック→STL/3MF→.gcode.3mf→送信して印刷。ケース1の伸縮式 LED リングとケース2のねじ蓋ケースのレンダリング](/images/claude-3d-printing/hero.png)
+![Claude Code で 3D プリントするモノを設計するシステム。会話で依頼→.scad を設計→画像で自己チェック→STL/3MF→.gcode.3mf→送信して印刷。ケース1の伸縮式 LED リングとケース2のねじ蓋ケースのレンダリング](/images/claude-3d-printing/cover.png)
 
 ## はじめに
 
