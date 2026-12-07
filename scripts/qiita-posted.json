@@ -222,5 +222,12 @@
     "title": "LM Studio の使い方を図で整理した——モデル選びから API サーバー・CLI まで",
     "posted_at": "2026-10-29T15:07:04Z",
     "updated_at": "2026-10-29T15:07:04Z"
+  },
+  "2026-12-08-claude-code-3d-printing.md": {
+    "url": "https://qiita.com/long-910/items/2e291c9a0476130ca910",
+    "item_id": "2e291c9a0476130ca910",
+    "title": "Claude Code で 3D プリントするモノを設計する——OpenSCAD × Bambu Lab でどこまで自動化できたか",
+    "posted_at": "2026-12-07T16:51:48Z",
+    "updated_at": "2026-12-07T16:51:48Z"
   }
 }
